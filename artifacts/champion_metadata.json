@@ -1,0 +1,63 @@
+{
+  "model_name": "paysentinel-fraud-clf",
+  "model_type": "xgboost",
+  "run_id": "3779105a6308451f96d69c52be7c592f",
+  "threshold_1pct_fpr": 0.6234431266784668,
+  "feature_names": [
+    "type_id",
+    "amount",
+    "log_amount",
+    "hour_of_day",
+    "day_of_month",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "orig_balance_ratio",
+    "orig_balance_delta",
+    "dest_balance_delta",
+    "is_orig_emptied",
+    "is_dest_merchant",
+    "orig_txn_count_1h",
+    "orig_txn_count_24h",
+    "dest_txn_count_1h",
+    "dest_txn_count_24h",
+    "orig_secs_since_last_txn",
+    "dest_secs_since_last_txn",
+    "amount_zscore_type",
+    "orig_amount_zscore_hist"
+  ],
+  "test_metrics": {
+    "pr_auc": 0.928340085110201,
+    "roc_auc": 0.9997686661578193,
+    "recall_at_1pct_fpr": 0.8461538461538461,
+    "false_decline_rate": 0.0,
+    "threshold": 0.6234431266784668
+  },
+  "comparison_table": [
+    {
+      "model": "lightgbm",
+      "pr_auc": 0.7384785791717953,
+      "roc_auc": 0.9614038435399046,
+      "recall_at_1pct_fpr": 0.9230769230769231,
+      "false_decline_rate": 0.00018689683294821258,
+      "threshold": 0.999999
+    },
+    {
+      "model": "xgboost",
+      "pr_auc": 0.928340085110201,
+      "roc_auc": 0.9997686661578193,
+      "recall_at_1pct_fpr": 0.8461538461538461,
+      "false_decline_rate": 0.0,
+      "threshold": 0.6234431266784668
+    },
+    {
+      "model": "pytorch_mlp",
+      "pr_auc": 0.6205611573710387,
+      "roc_auc": 0.9875249631434218,
+      "recall_at_1pct_fpr": 0.7692307692307693,
+      "false_decline_rate": 0.005131167595487291,
+      "threshold": 0.1385483592748642
+    }
+  ]
+}

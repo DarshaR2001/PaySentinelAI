@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/raw/
+mlruns/
+artifacts/*.onnx
+artifacts/*.joblib
+artifacts/*.pt
+artifacts/*.npz
+frontend/node_modules/
+frontend/.next/
